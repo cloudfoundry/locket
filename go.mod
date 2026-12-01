@@ -3,15 +3,15 @@ module code.cloudfoundry.org/locket
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/clock v1.97.0
-	code.cloudfoundry.org/debugserver v0.124.0
-	code.cloudfoundry.org/diego-db-helpers v0.27.0
-	code.cloudfoundry.org/diego-logging-client v0.134.0
-	code.cloudfoundry.org/durationjson v0.99.0
+	code.cloudfoundry.org/clock v1.98.0
+	code.cloudfoundry.org/debugserver v0.125.0
+	code.cloudfoundry.org/diego-db-helpers v0.28.0
+	code.cloudfoundry.org/diego-logging-client v0.135.0
+	code.cloudfoundry.org/durationjson v0.100.0
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1
 	code.cloudfoundry.org/inigo v0.0.0-20250908175034-b7230e46c815
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	github.com/gogo/protobuf v1.3.2
 	github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d
 	github.com/onsi/ginkgo/v2 v2.34.0
@@ -27,7 +27,7 @@ require (
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
-	github.com/go-sql-driver/mysql v1.10.2 // indirect
+	github.com/go-sql-driver/mysql v1.11.0 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/pprof v0.0.0-20261118010117-084b33a85f63 // indirect
@@ -45,7 +45,7 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261130183617-828f6ef09496 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
